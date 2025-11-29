@@ -7,6 +7,9 @@
 
 BookHive is a full-stack online bookstore application designed for book enthusiasts to browse, purchase, and manage their favorite titles. With a sleek, responsive interface and secure user authentication, BookHive offers a seamless shopping experience powered by modern web technologies.
 
+> Originally developed as a college team project.  
+> This repository is my personal copy and is kept for portfolio and reference purposes.
+
 ## Table of Contents
 - [Features](#features)
 - [Tech Stack](#tech-stack)
@@ -40,7 +43,7 @@ Follow these steps to set up BookHive locally:
 
 1. **Clone the repository**:
    ```bash
-   git clone https://github.com/dynagod/BookHive.git
+   git clone git clone https://github.com/Asmiit7/BookHive.git
    cd BookHive
    ```
 
@@ -133,36 +136,19 @@ BookHive/
 ```
 
 ## Contributing
-We welcome contributions to enhance BookHive! To contribute:
-1. Fork the repository.
-2. Create a feature branch:
-   ```bash
-   git checkout -b feature/your-feature
-   ```
-3. Commit your changes:
-   ```bash
-   git commit -m "Add your feature"
-   ```
-4. Push to your branch:
-   ```bash
-   git push origin feature/your-feature
-   ```
-5. Open a pull request with a detailed description.
+This project is not actively maintained.
+It is preserved strictly as a college project and portfolio reference.
 
-**Guidelines**:
-- Follow ESLint rules for JavaScript/React code.
-- Write tests for new backend features (see `backend/controllers/`).
-- Ensure responsiveness for frontend changes.
 
 ## FAQ
-**Q: Why am I getting a MongoDB connection error?**  
-A: Verify your `MONGO_URI` in `backend/.env`. Ensure MongoDB is running or your Atlas cluster is accessible.
+Q: Why am I getting a MongoDB connection error?
+A: Verify your MONGO_URI in backend/.env. Ensure MongoDB is running or your Atlas cluster is accessible.
 
-**Q: How do I generate a secure `JWT_SECRET`?**  
-A: Use a random string generator or a command like `openssl rand -base64 32` to create a secure key.
+Q: How do I generate a secure JWT_SECRET?
+A: Use a random string generator or a command like openssl rand -base64 32.
 
-**Q: Why is the frontend not connecting to the backend?**  
-A: Check that `REACT_APP_API_URL` in `frontend/.env` matches the backend's URL (`http://localhost:5000/api`).
+Q: Why is the frontend not connecting to the backend?
+A: Check that REACT_APP_API_URL in frontend/.env matches the backend URL.
 
 ## License
 This project is licensed under the MIT License. See the [LICENSE](LICENSE) file for details.
